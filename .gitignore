@@ -1,0 +1,4 @@
+openvoltam_results/
+figures/
+__pycache__/
+*.bin

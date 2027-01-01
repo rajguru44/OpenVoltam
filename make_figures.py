@@ -133,7 +133,7 @@ def figure3():
         x = np.arange(1, len(z) + 1) / len(z) * 1.6
         ax.plot(x[8:], z[8:], color=c, lw=1.1 if m == "uniform" else .8, label=f"{m.capitalize()} model, misfit {r['misfit']:.1f} %")
         print(f"  fit of uneven electrode, {m}: misfit {r['misfit']:.2f} %, spread {r['spread']:.2f}")
-    ax.axhline(0, color="black", lw=.6); ax.axvline(.8, color=GREY, lw=.8, ls=":")
+    ax.axhline(0, color="black", lw=.6); ax.axvline(.8, ymax=.78, color=GREY, lw=.8, ls=":")
     ax.set_xticks([0, .4, .8, 1.2, 1.6]); ax.set_xticklabels(["−0.2", "0.2", "0.6", "0.2", "−0.2"])
     ax.set_xlabel("Potential during the cycle / V"); ax.set_ylabel("Data − fit / % of peak height")
     ax.set_ylim(-16, 24); ax.set_xlim(0, 1.6); ax.legend(loc="upper left"); letter(ax, "b")

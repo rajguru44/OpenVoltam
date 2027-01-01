@@ -58,7 +58,7 @@ The model is for a one-electron reaction of a dissolved probe, with planar diffu
 
 ## Citation
 
-See `CITATION.cff`, or use "Cite this repository" on GitHub.
+A paper describing OpenVoltam is in preparation. Once it is published, please cite the paper. Its reference will be added here.
 
 ## Licence
 
